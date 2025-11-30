@@ -236,13 +236,13 @@ const Profile = () => {
         {/* 🔥 Quick Actions */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center pt-20">
           <button 
-            onClick={() => navigate('/attendance')} 
+            onClick={() => navigate('/attendance-history')} 
             className="px-12 py-6 bg-gradient-to-r from-emerald-500 to-teal-500 text-white rounded-3xl font-bold text-lg shadow-3xl hover:shadow-4xl hover:from-emerald-600 hover:to-teal-600 transition-all duration-300 border-2 border-emerald-400/30 transform hover:-translate-y-1"
           >
             📊 View Attendance
           </button>
           <button 
-            onClick={() => navigate('/')} 
+            onClick={() => navigate('/employee-dashboard')} 
             className="px-12 py-6 bg-white/20 backdrop-blur-xl rounded-3xl border border-white/30 text-white font-bold text-lg hover:bg-white/30 hover:shadow-3xl transition-all duration-300 transform hover:-translate-y-1"
           >
             ← Back to Dashboard

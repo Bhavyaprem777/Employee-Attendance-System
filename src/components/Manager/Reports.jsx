@@ -266,7 +266,7 @@ Total Employees Avg: ${Math.round(reportData.reduce((sum, row) => sum + row.tota
 
         <div className="text-center">
           <button
-            onClick={() => navigate('/manager')}
+            onClick={() => navigate('/manager-dashboard')}
             className="inline-flex items-center gap-3 px-12 py-6 bg-gradient-to-r from-emerald-500 to-teal-600 text-white text-xl font-black rounded-3xl shadow-3xl hover:shadow-4xl transition-all hover:scale-105"
           >
             👈 Back to Dashboard
