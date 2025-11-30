@@ -1,0 +1,22 @@
+export const mockEmployees = [
+  { id: 'EMP001', name: 'John Smith', dept: 'Engineering', status: 'Present', date: '2025-11-30', time: '09:15 AM', attendance: '98%' },
+  { id: 'EMP002', name: 'Sarah Wilson', dept: 'HR', status: 'Present', date: '2025-11-30', time: '08:50 AM', attendance: '100%' },
+  { id: 'EMP003', name: 'Mike Johnson', dept: 'Engineering', status: 'Absent', date: '2025-11-30', time: '-', attendance: '92%' },
+  { id: 'EMP004', name: 'Emily Davis', dept: 'Design', status: 'Late', date: '2025-11-30', time: '09:45 AM', attendance: '95%' },
+  { id: 'EMP005', name: 'David Brown', dept: 'Marketing', status: 'Present', date: '2025-11-30', time: '09:00 AM', attendance: '97%' },
+  { id: 'EMP006', name: 'Lisa Anderson', dept: 'Sales', status: 'On Leave', date: '2025-11-30', time: '-', attendance: '94%' },
+  { id: 'EMP007', name: 'Chris Taylor', dept: 'Engineering', status: 'Present', date: '2025-11-29', time: '09:20 AM', attendance: '99%' },
+  { id: 'EMP008', name: 'Anna Martinez', dept: 'HR', status: 'Present', date: '2025-11-29', time: '08:45 AM', attendance: '96%' },
+  { id: 'EMP009', name: 'Tom Garcia', dept: 'Design', status: 'Late', date: '2025-11-29', time: '10:00 AM', attendance: '93%' },
+  { id: 'EMP010', name: 'Robert Lewis', dept: 'Sales', status: 'Absent', date: '2025-11-29', time: '-', attendance: '91%' },
+  { id: 'EMP011', name: 'Jennifer White', dept: 'Engineering', status: 'Present', date: '2025-11-28', time: '09:10 AM', attendance: '97%' },
+  { id: 'EMP012', name: 'James Clark', dept: 'Marketing', status: 'Late', date: '2025-11-28', time: '09:50 AM', attendance: '94%' },
+  { id: 'EMP013', name: 'Patricia Harris', dept: 'HR', status: 'Present', date: '2025-11-28', time: '08:55 AM', attendance: '99%' },
+  { id: 'EMP014', name: 'William Thompson', dept: 'Design', status: 'Absent', date: '2025-11-28', time: '-', attendance: '90%' },
+  { id: 'EMP015', name: 'Linda Rodriguez', dept: 'Sales', status: 'Present', date: '2025-11-28', time: '09:05 AM', attendance: '96%' },
+  { id: 'EMP016', name: 'Richard Walker', dept: 'Engineering', status: 'On Leave', date: '2025-11-27', time: '-', attendance: '95%' },
+  { id: 'EMP017', name: 'Elizabeth Lee', dept: 'Marketing', status: 'Present', date: '2025-11-27', time: '09:25 AM', attendance: '98%' },
+  { id: 'EMP018', name: 'Joseph Martin', dept: 'HR', status: 'Late', date: '2025-11-27', time: '09:55 AM', attendance: '92%' },
+  { id: 'EMP019', name: 'Susan Garcia', dept: 'Design', status: 'Present', date: '2025-11-27', time: '09:30 AM', attendance: '100%' },
+  { id: 'EMP020', name: 'Thomas Jackson', dept: 'Sales', status: 'Absent', date: '2025-11-27', time: '-', attendance: '89%' }
+];
