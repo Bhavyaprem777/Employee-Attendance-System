@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { mockUser, mockAttendance, recentAttendance } from '../../data/mockData'; 
+//import { mockUser, mockAttendance, recentAttendance } from '../../data/mockData'; 
 
 const AttendanceHistory = () => {
   const navigate = useNavigate();
@@ -164,9 +164,10 @@ const AttendanceHistory = () => {
     a.click();
   };
 
-  useEffect(() => {
-    filterDataByRange(timeRange);
-  }, [timeRange]);
+ useEffect(() => {
+  filterDataByRange(timeRange);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+}, [timeRange]);
 
   // === PIE CHART CALCULATION START ===
   const radius = 45;
