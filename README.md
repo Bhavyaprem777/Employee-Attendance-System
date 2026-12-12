@@ -1,83 +1,71 @@
-                                  🚀  EMPLOYEE ATTENDANCE TRACKING SYSTEM (EATS)
-EATS is a full-stack, two-sided dashboard application designed to manage and monitor employee attendance in real-time. It provides distinct, role-based views for both Employees (personal tracking) and Managers (team overview and analytics).
-Role             Login Email (Mock),                     View
-Employee         employee@example.com,           "Personal Dashboard (Check-in/out, History)"
-Manager          manager@example.com,            "Manager Dashboard (Team KPIs, Filtering, Reporting)"
+# 📋 Employee Attendance Tracking System (EATS)
 
-💻 Technical Stack
-Frontend: React.js (Functional Components, Hooks), React Router DOM
-Styling: Tailwind CSS (for rapid, utility-first styling and responsive design)
-Architecture Blueprint (Backend): Node.js, Express.js
-Database Modeling: Mongoose/MongoDB Schemas (for architectural clarity)
-Data Persistence: Client-side localStorage (See the Architecture Note below)
+A responsive, role-based web application designed to track and manage employee attendance in real time, featuring dedicated dashboards for **Employees** (personal check-in/out and attendance history) and **Managers** (team KPIs, filtering, and reporting).
 
-💡 Architecture & Data Strategy
-❗ Critical Note on Technical Strategy (24-Hour Deadline)
-This project successfully separates the Frontend and Backend into distinct directories. However, to ensure all core deliverables were met and the complete UI/UX was functional within the limited timeframe, a strategic compromise was made on live data persistence:
+🔗 **Live Demo:** [employee-attendance-system-omega.vercel.app](https://employee-attendance-system-omega.vercel.app/)
 
-Backend (/backend): The directory contains a complete API specification blueprint (index.js). This file defines all necessary Express routes and Mongoose Schemas but returns mock data (from a JS object) instead of connecting to a live MongoDB instance.
+---
 
-Frontend (/src): The application uses client-side localStorage to simulate user authentication, real-time check-in/out status, and attendance history.
+## 🔑 Demo Credentials
 
-This strategy ensures the project demonstrates complete architectural competence while delivering a fully functional front-end experience.
+Use the pre-configured mock accounts below to explore both role views immediately:
 
-⚙️ Setup and Running Instructions
-1. Clone the Repository
-git clone <YOUR_REPO_URL>
-cd employee-attendance-system
+| Role | Login Email | Dashboard View |
+| :--- | :--- | :--- |
+| **Employee** | `employee@example.com` | Personal Dashboard (Check-in/out, Attendance History & Profile) |
+| **Manager** | `manager@example.com` | Manager Dashboard (Team KPIs, Employee Filtering & Reports) |
 
-2. Frontend Setup (React)The frontend application provides the live, working interface.Bash# Navigate to the root directory
+---
+
+## ✨ Key Features
+
+* **Role-Based Authentication:** Separate entry flows and route guards for Employee and Manager workspaces.
+* **Employee Workspace:** One-click daily check-in/check-out status tracking, personal attendance logs, and profile overview.
+* **Manager Workspace:** Team-wide attendance KPIs, employee-level status filtering, and calendar/reporting views.
+* **Pre-Seeded Sample Data:** Ships with embedded attendance records and team statistics so all charts and tables work out of the box.
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend:** React.js (Functional Components, Hooks), React Router DOM, Tailwind CSS
+* **Backend Blueprint:** Node.js, Express.js, Mongoose / MongoDB Schemas
+* **State & Persistence:** Client-side `localStorage` + Mock REST API Specification
+
+---
+
+## 🏗️ Architecture & Data Strategy
+
+To deliver a complete, interactive frontend experience alongside a documented backend contract within a 24-hour build window:
+
+* **Frontend (`/src`):** Uses client-side `localStorage` pre-populated with realistic seed data to handle mock authentication, live check-in/check-out toggles, and history filtering without external latency.
+* **Backend (`/backend`):** Contains a complete Express.js and Mongoose schema blueprint (`index.js`) defining the REST endpoints and database models for seamless transition to a live MongoDB cluster.
+
+---
+
+## 📸 Screenshots
+
+| Authentication Screen | Employee Dashboard |
+| :---: | :---: |
+| <img width="462" height="578" alt="Screenshot 2026-12-12 191755" src="https://github.com/user-attachments/assets/b6b33961-9d7d-4283-8d7c-16e1964c1cdc" />
+|<img width="995" height="568" alt="Screenshot 2026-12-12 191721" src="https://github.com/user-attachments/assets/dd18a0f1-42ad-4abc-855a-ae522436ad80" />
+ |
+
+| Manager KPI Dashboard | Team Attendance & Reports |
+| :---: | :---: |
+| <img width="1022" height="521" alt="Screenshot 2026-12-12 191833" src="https://github.com/user-attachments/assets/976af851-2d06-4cfb-928f-fbf14a959529" />
+ | <img width="958" height="572" alt="Screenshot 2026-12-12 191842" src="https://github.com/user-attachments/assets/aa0ea26c-fdd3-4ec7-b2cf-45b29bede8cf" />
+ |
+
+---
+
+## ⚙️ Local Setup & Installation
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/Bhavyaprem777/Employee-Attendance-System.git](https://github.com/Bhavyaprem777/Employee-Attendance-System.git)
+cd Employee-Attendance-System
+**2. Run the Frontend**
 npm install
-# Start the React development server
 npm start
-# Application runs at: http://localhost:3000
 
-3. Backend Setup (Mock API Blueprint)This server defines the API contract and returns mock data on port 5000.Bash# Navigate to the backend directory
-cd backend
-# Install Node/Express dependencies
-npm install
-# Start the mock API server
-node index.js
-# Server runs at: http://localhost:5000
-Note: The running frontend does not make calls to this local backend, but the server running proves the architecture is sound.
-
-🔑 Environment Variables (.env.example)
-While the application runs without a database, a production backend would require these variables.
-
-backend/.env.example
-# MongoDB Connection String (Required for a LIVE connection)
-MONGODB_URI="mongodb+srv://user:password@clustername/attendance_db" 
-
-# Server Port
-PORT=5000 
-
-# JWT Secret for Auth Tokens
-JWT_SECRET="YOUR_SECURE_SECRET_KEY_HERE"
-
-📊 Seed Data & Sample Users
-The application is immediately functional upon running due to embedded sample data:
-
-User Authentication: Use the mock emails listed at the top for testing login flow.
-
-Attendance History/Stats: All sample attendance data and aggregated statistics (for both Employee and Manager dashboards) are embedded within the frontend's local storage management logic and the backend's mockData object.
-
-🖼️ Screenshots
-The full set of screenshots are stored in the dedicated /images directory.
-
-1. Authentication Screen
-The entry point for both Employee and Manager roles.
-
-2. Employee Dashboard & Core Functionality
-This combines the main dashboard view with the essential attendance actions (Mark Attendance).
-
-3. Employee History/Profile
-The detailed view of personal attendance records.
-
-4. Manager Dashboard (Key Performance Indicators)
-The primary overview for the manager showing team statistics.
-
-5. All Employees Attendance
-Detailed listing and filtering of the entire team's attendance.
-
-6. Manager Team Tools
-View demonstrating the Team Calendar or Reports interface, highlighting management capabilities.
